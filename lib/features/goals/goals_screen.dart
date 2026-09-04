@@ -1,0 +1,2 @@
+import 'package:flutter/material.dart'; import '../../core/widgets/nano_widgets.dart';
+class GoalsScreen extends StatelessWidget { const GoalsScreen({super.key}); @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: const Text('Goals')), body: const Padding(padding: EdgeInsets.all(20), child: NanoState.empty(message: 'Create a goal to connect your habits to what matters.'))); }

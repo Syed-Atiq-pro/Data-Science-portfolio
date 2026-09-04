@@ -1,0 +1,2 @@
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+class NotificationService { final _plugin = FlutterLocalNotificationsPlugin(); Future<void> initialize() => _plugin.initialize(const InitializationSettings(android: AndroidInitializationSettings('@mipmap/ic_launcher'), iOS: DarwinInitializationSettings())); String? habitIdFromPayload(String? payload) => payload != null && RegExp(r'^habit:[\w-]+$').hasMatch(payload) ? payload.substring(6) : null; }
